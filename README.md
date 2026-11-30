@@ -75,7 +75,6 @@ VPS World：[https://vpsworld.org/](https://vpsworld.org/)
 | --- | --- |
 | 网页在线客服 | ✅ (全天在线指导，iOS 用户可联系客服免费获取海外 Apple ID) |
 | 新人首单 9 折优惠码 | `lingmao` (限新用户首次下单，年付小包不支持) |
-| 推广返佣机制 | 10% 邀请返佣 |
 | 客户端使用说明 | 官方已暂停第三方订阅链接及 Clash/Shadowrocket 等第三方客户端支持；请统一使用官方专属客户端（Windows/macOS/Android）或 iOS 端 **Nextin**（识别码 `lmwl`）登录使用 |
 
 ## 📩 机场自荐
